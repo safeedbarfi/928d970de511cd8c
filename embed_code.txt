@@ -1,0 +1,8 @@
+Video URL:
+https://safeedbarfi.github.io/player/?list=https://raw.githubusercontent.com/safeedbarfi/928d970de511cd8c/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://safeedbarfi.github.io/player/?list=https://raw.githubusercontent.com/safeedbarfi/928d970de511cd8c/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Thumbnail URL:
+https://i.ibb.co/ZpzfrCSP/Toonworld4all-Pokemon-S15-E12-Stopping-the-rage-of-legends-Part-2-1080p-HEVC-10bit-JIO-WEB-DL-Multi.jpg
